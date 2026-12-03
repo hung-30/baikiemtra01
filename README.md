@@ -10,7 +10,7 @@
 ---
 
 ## PHẦN LÝ THUYẾT
-- ### Câu 1: Value Types và Reference Types (Stack vs. Heap)
+### Câu 1: Value Types và Reference Types (Stack vs. Heap)
 Sự khác biệt cốt lõi nằm ở cách bộ nhớ được cấp phát và lưu trữ dữ liệu:
 
 Value Types (Kiểu giá trị):
@@ -33,10 +33,10 @@ Giải phóng: Phụ thuộc vào Garbage Collector (GC). Khi không còn biến
 
 Đại diện: class, string, array, delegate, object, interface.
 
-- ### Câu 2:
+### Câu 2:
 Init-only Properties (init) so với setTính năng init (ra mắt từ C# 9) giải quyết bài toán tạo ra các đối tượng bất biến (immutable) nhưng vẫn có cú pháp khởi tạo tiện lợi.Đặc điểmTừ khóa setTừ khóa initKhả năng gán giá trịCó thể gán lại giá trị ở bất kỳ đâu, bất kỳ lúc nào trong vòng đời đối tượng.Chỉ được phép gán giá trị duy nhất một lần trong quá trình khởi tạo (Constructor hoặc Object Initializer).Tính bất biếnKhông đảm bảo (Mutable).Đảm bảo tính bất biến (Immutable). Sau khi khởi tạo xong, thuộc tính trở thành Read-only.
 
-- ### Câu 3: virtual và override trong Đa hình
+### Câu 3: virtual và override trong Đa hình
 Hai từ khóa này là cặp bài trùng để triển khai tính Đa hình động (Dynamic Polymorphism) tại thời điểm chạy (Runtime):
 
 virtual (Nằm ở Lớp Cha):
@@ -49,7 +49,7 @@ override (Nằm ở Lớp Con):
 
 Sự khác biệt khi thực thi: Khi bạn gọi một phương thức thông qua con trỏ kiểu Lớp Cha đang trỏ tới đối tượng Lớp Con, C# sẽ tự động dò tìm xem phương thức đó có bị override không. Nếu có, nó sẽ chạy code của Lớp Con (Late Binding).
 
-- ### Câu 4: Truy xuất thành phần static qua thể hiện (Object)
+### Câu 4: Truy xuất thành phần static qua thể hiện (Object)
 Một thành phần khai báo là static (biến, phương thức) thuộc về chính bản thân Lớp (Class) đó, chứ không thuộc về bất kỳ một phiên bản (Object Instance) cụ thể nào.
 
 C# không cho phép dùng toán tử new tạo object rồi gọi thành viên static (như myObject.MyStaticMethod()) vì:

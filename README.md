@@ -34,14 +34,14 @@ Giải phóng: Phụ thuộc vào Garbage Collector (GC). Khi không còn biến
 Đại diện: class, string, array, delegate, object, interface.
 
 ### Câu 2: Tính năng Init-only Properties (init) trong C# 9/10 khác gì so với thuộc tính có set thông thường? Nêu trường hợp sử dụng thực tế.
--set thông thường: Có thể đọc và thay đổi giá trị bất kỳ lúc nào trong suốt vòng đời của đối tượng (miễn là đúng phạm vi truy cập như public, private).
--init: Chỉ cho phép gán giá trị trong giai đoạn khởi tạo đối tượng, bao gồm:
-Bên trong Constructor.
-Trong Object Initializer (new User { Name = "An" }).
-Trong biểu thức with (với record hoặc struct). Sau khi khởi tạo xong, thuộc tính trở thành chỉ đọc (read-only); mọi nỗ lực gán lại giá trị sẽ gây lỗi biên dịch (compile-time error).
-Trường hợp sử dụng thực tế:
-DTO / Request / Response Models / record: Khi cần dữ liệu bất biến (immutable) để đảm bảo an toàn trong đa luồng (thread-safe) hoặc tránh bị sửa đổi ngoài ý muốn sau khi nhận dữ liệu, nhưng vẫn muốn cú pháp khởi tạo gọn gàng bằng { ... } thay vì phải viết constructor có hàng chục tham số.
-Đối tượng cấu hình (Configuration/Options): Đọc từ file config lúc khởi động ứng dụng, sau đó khóa không cho code khác sửa đổi trong lúc chạy.
+- set thông thường: Có thể đọc và thay đổi giá trị bất kỳ lúc nào trong suốt vòng đời của đối tượng (miễn là đúng phạm vi truy cập như public, private).
+- init: Chỉ cho phép gán giá trị trong giai đoạn khởi tạo đối tượng, bao gồm:
+   - Bên trong Constructor.
+   - Trong Object Initializer (new User { Name = "An" }).
+   - Trong biểu thức with (với record hoặc struct). Sau khi khởi tạo xong, thuộc tính trở thành chỉ đọc (read-only); mọi nỗ lực gán lại giá trị sẽ gây lỗi biên dịch (compile-time error).
+- Trường hợp sử dụng thực tế:
+   - DTO / Request / Response Models / record: Khi cần dữ liệu bất biến (immutable) để đảm bảo an toàn trong đa luồng (thread-safe) hoặc tránh bị sửa đổi ngoài ý muốn sau khi nhận dữ liệu, nhưng vẫn muốn cú pháp khởi tạo gọn gàng bằng { ... } thay vì phải viết constructor có hàng chục tham số.
+   - Đối tượng cấu hình (Configuration/Options): Đọc từ file config lúc khởi động ứng dụng, sau đó khóa không cho code khác sửa đổi trong lúc chạy.
 ### Câu 3: Phân biệt sự khác nhau giữa phương thức virtual ở lớp cha và phương thức override ở lớp con khi triển khai tính Đa hình (Polymorphism).
 Hai từ khóa này là cặp bài trùng để triển khai tính Đa hình động (Dynamic Polymorphism) tại thời điểm chạy (Runtime):
 

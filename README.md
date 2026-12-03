@@ -68,4 +68,5 @@ Thiết kế ngôn ngữ chặt chẽ: C# ép buộc bạn phải gọi qua tên
 
 ---
 
-## KẾT QUẢ THỰC HÀNH
+## PHẦN BÀI TẬP THỰC HÀNH LẬP TRÌNH OPP
+## PHẦN BÀI TẬP THỰC HÀNH WINFORMS GUI

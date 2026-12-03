@@ -13,7 +13,7 @@
 ### Câu 1: Trình bày sự khác nhau giữa Value Types (Kiểu giá trị) và Reference Types (Kiểu tham chiếu) trong C# về cơ chế lưu trữ vùng nhớ (Stack vs Heap).
 Sự khác biệt cốt lõi nằm ở cách bộ nhớ được cấp phát và lưu trữ dữ liệu:
 
-Value Types (Kiểu giá trị):
+- Value Types (Kiểu giá trị):
 
 Cơ chế: Lưu trữ trực tiếp giá trị của dữ liệu.
 
@@ -23,7 +23,7 @@ Giải phóng: Bộ nhớ tự động được giải phóng ngay khi biến ra
 
 Đại diện: int, float, double, bool, char, struct, enum.
 
-Reference Types (Kiểu tham chiếu):
+- Reference Types (Kiểu tham chiếu):
 
 Cơ chế: Lưu trữ địa chỉ (tham chiếu) trỏ tới vị trí bộ nhớ chứa dữ liệu thực sự, không lưu trực tiếp dữ liệu.
 
@@ -39,11 +39,11 @@ Init-only Properties (init) so với setTính năng init (ra mắt từ C# 9) gi
 ### Câu 3: Phân biệt sự khác nhau giữa phương thức virtual ở lớp cha và phương thức override ở lớp con khi triển khai tính Đa hình (Polymorphism).
 Hai từ khóa này là cặp bài trùng để triển khai tính Đa hình động (Dynamic Polymorphism) tại thời điểm chạy (Runtime):
 
-virtual (Nằm ở Lớp Cha):
+- virtual (Nằm ở Lớp Cha):
 
 Được sử dụng khi khai báo một phương thức ở lớp cơ sở (Base class). Nó báo hiệu cho trình biên dịch rằng: "Phương thức này có một hành vi mặc định, nhưng tôi cho phép các lớp con thay đổi hành vi này nếu chúng muốn".
 
-override (Nằm ở Lớp Con):
+- override (Nằm ở Lớp Con):
 
 Được sử dụng ở lớp kế thừa (Derived class) để ghi đè lại phương thức virtual (hoặc abstract) của lớp cha. Nó cung cấp một logic hoàn toàn mới hoặc bổ sung thêm logic cho phương thức cũ.
 
